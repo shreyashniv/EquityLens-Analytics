@@ -1,0 +1,5 @@
+name: high_dna_deprivation_pattern
+description: Elevated DNA rates in most deprived areas
+dna_base_rate: 0.15
+deprivation_adjustment: 0.18
+target_quintiles: [1, 2]

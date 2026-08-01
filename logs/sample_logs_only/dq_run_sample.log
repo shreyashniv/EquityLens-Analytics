@@ -1,0 +1,5 @@
+2026-01-15 09:01:00 INFO Starting data quality checks
+2026-01-15 09:01:02 INFO PASS no_missing_deprivation_band
+2026-01-15 09:01:03 INFO PASS no_duplicate_population_keys
+2026-01-15 09:01:04 INFO PASS valid_segment_mapping
+2026-01-15 09:01:05 INFO All DQ checks passed

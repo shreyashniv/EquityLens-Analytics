@@ -1,0 +1,43 @@
+service_name,ethnicity_code,total_invited,total_took_up,uptake_rate,ethnicity_label
+Bowel Screening,AS,1103,476,43.2,Asian or Asian British
+Bowel Screening,BL,281,120,42.7,Black or Black British
+Bowel Screening,MI,199,97,48.7,Mixed
+Bowel Screening,OT,747,323,43.2,Other
+Bowel Screening,WB,3864,2048,53.0,White British
+Bowel Screening,WO,383,200,52.2,White Other
+Breast Screening,AS,1282,652,50.9,Asian or Asian British
+Breast Screening,BL,331,186,56.2,Black or Black British
+Breast Screening,MI,240,143,59.6,Mixed
+Breast Screening,OT,922,490,53.1,Other
+Breast Screening,WB,4572,2762,60.4,White British
+Breast Screening,WO,455,272,59.8,White Other
+Cardiovascular Risk Check,AS,4203,1136,27.0,Asian or Asian British
+Cardiovascular Risk Check,BL,1094,290,26.5,Black or Black British
+Cardiovascular Risk Check,MI,806,264,32.8,Mixed
+Cardiovascular Risk Check,OT,3076,837,27.2,Other
+Cardiovascular Risk Check,WB,15280,5595,36.6,White British
+Cardiovascular Risk Check,WO,1594,601,37.7,White Other
+Cervical Screening,AS,2989,1641,54.9,Asian or Asian British
+Cervical Screening,BL,777,404,52.0,Black or Black British
+Cervical Screening,MI,593,346,58.3,Mixed
+Cervical Screening,OT,2211,1181,53.4,Other
+Cervical Screening,WB,11246,7098,63.1,White British
+Cervical Screening,WO,1136,727,64.0,White Other
+Diabetes Prevention,AS,4203,1011,24.1,Asian or Asian British
+Diabetes Prevention,BL,1094,274,25.0,Black or Black British
+Diabetes Prevention,MI,806,244,30.3,Mixed
+Diabetes Prevention,OT,3076,757,24.6,Other
+Diabetes Prevention,WB,15280,5124,33.5,White British
+Diabetes Prevention,WO,1594,531,33.3,White Other
+Flu Vaccination,AS,8047,2710,33.7,Asian or Asian British
+Flu Vaccination,BL,2049,684,33.4,Black or Black British
+Flu Vaccination,MI,1545,608,39.4,Mixed
+Flu Vaccination,OT,5899,1983,33.6,Other
+Flu Vaccination,WB,29445,12448,42.3,White British
+Flu Vaccination,WO,3015,1290,42.8,White Other
+NHS Health Check,AS,4203,1233,29.3,Asian or Asian British
+NHS Health Check,BL,1094,326,29.8,Black or Black British
+NHS Health Check,MI,806,290,36.0,Mixed
+NHS Health Check,OT,3076,897,29.2,Other
+NHS Health Check,WB,15280,6080,39.8,White British
+NHS Health Check,WO,1594,617,38.7,White Other

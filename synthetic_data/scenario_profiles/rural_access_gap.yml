@@ -1,0 +1,5 @@
+name: rural_access_gap
+description: Reduced uptake in rural areas
+rural_uptake_reduction: 0.12
+digital_exclusion_increase: 0.08
+target_areas: [Cornwall, Plymouth, Norwich, Cambridge]

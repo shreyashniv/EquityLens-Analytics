@@ -1,0 +1,5 @@
+name: low_screening_uptake_pattern
+description: Low screening uptake in ethnic minority communities
+base_uptake_reduction: 0.15
+target_ethnicities: [AS, BL, OT]
+services: [CERV, BREA, BOWL]

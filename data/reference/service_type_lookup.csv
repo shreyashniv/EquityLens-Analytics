@@ -1,0 +1,8 @@
+service_code,service_name,eligible_min_age,eligible_max_age,eligible_gender,national_avg_uptake_pct
+CERV,Cervical Screening,25,64,F,0.72
+BREA,Breast Screening,50,70,F,0.68
+BOWL,Bowel Screening,60,74,ALL,0.58
+FLU,Flu Vaccination,18,90,ALL,0.52
+NHSHC,NHS Health Check,40,74,ALL,0.48
+DIAB,Diabetes Prevention,40,74,ALL,0.42
+CARD,Cardiovascular Risk Check,40,74,ALL,0.45

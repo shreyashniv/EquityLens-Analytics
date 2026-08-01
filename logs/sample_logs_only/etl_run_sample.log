@@ -1,0 +1,4 @@
+2026-01-15 09:00:01 INFO Starting ETL pipeline
+2026-01-15 09:00:05 INFO 50000 records extracted from demographics
+2026-01-15 09:00:12 INFO 161490 records extracted from service uptake
+2026-01-15 09:00:22 INFO ETL pipeline complete

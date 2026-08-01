@@ -1,0 +1,5 @@
+name: digital_exclusion_pattern
+description: Impact of digital exclusion on preventive care access
+digital_exclusion_uptake_reduction: 0.15
+digital_exclusion_dna_increase: 0.08
+target_groups: [age_65_plus, deprivation_quintile_1]

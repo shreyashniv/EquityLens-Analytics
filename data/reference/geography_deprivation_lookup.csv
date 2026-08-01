@@ -1,0 +1,29 @@
+region,area_name,imd_score,deprivation_quintile,deprivation_band,is_rural,population_estimate
+North East,Newcastle upon Tyne,42.1,1,Most Deprived,0,201958
+North East,Sunderland,45.3,1,Most Deprived,0,226867
+North West,Manchester,38.7,1,Most Deprived,0,211932
+North West,Liverpool,41.2,1,Most Deprived,0,339178
+North West,Blackpool,44.8,1,Most Deprived,0,199879
+Yorkshire,Leeds,35.4,2,More Deprived,0,190268
+Yorkshire,Bradford,39.1,1,Most Deprived,0,287892
+Yorkshire,Sheffield,33.2,2,More Deprived,0,134886
+East Midlands,Nottingham,36.8,2,More Deprived,0,217337
+East Midlands,Leicester,34.5,2,More Deprived,0,167498
+East Midlands,Derby,30.1,3,Average,0,255203
+West Midlands,Birmingham,37.9,1,Most Deprived,0,271335
+West Midlands,Coventry,31.4,2,More Deprived,0,121090
+West Midlands,Wolverhampton,40.2,1,Most Deprived,0,144820
+East of England,Norwich,28.3,3,Average,1,342913
+East of England,Cambridge,18.2,5,Least Deprived,1,274027
+East of England,Luton,33.7,2,More Deprived,0,332709
+London,Tower Hamlets,43.6,1,Most Deprived,0,279041
+London,Hackney,41.1,1,Most Deprived,0,347455
+London,Westminster,22.4,4,Less Deprived,0,183355
+London,Richmond,12.3,5,Least Deprived,0,315796
+London,Kensington,15.7,5,Least Deprived,0,294176
+South East,Brighton,26.1,3,Average,0,264779
+South East,Oxford,19.8,4,Less Deprived,0,338795
+South East,Southampton,29.4,3,Average,0,236730
+South West,Bristol,24.7,3,Average,0,229503
+South West,Plymouth,35.6,2,More Deprived,1,210523
+South West,Cornwall,31.2,2,More Deprived,1,82747

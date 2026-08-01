@@ -1,0 +1,8 @@
+name: Fairness Concern
+description: Flag a fairness or bias issue
+labels: [fairness]
+body:
+  - type: textarea
+    id: concern
+    attributes:
+      label: Describe the fairness concern

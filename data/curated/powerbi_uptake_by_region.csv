@@ -1,0 +1,64 @@
+region,service_name,total_invited,total_took_up,uptake_rate
+East Midlands,Bowel Screening,666,333,50.0
+East Midlands,Breast Screening,839,512,61.0
+East Midlands,Cardiovascular Risk Check,2664,899,33.7
+East Midlands,Cervical Screening,2039,1235,60.6
+East Midlands,Diabetes Prevention,2664,885,33.2
+East Midlands,Flu Vaccination,5244,2085,39.8
+East Midlands,NHS Health Check,2664,972,36.5
+East of England,Bowel Screening,743,403,54.2
+East of England,Breast Screening,889,566,63.7
+East of England,Cardiovascular Risk Check,2852,1173,41.1
+East of England,Cervical Screening,2119,1424,67.2
+East of England,Diabetes Prevention,2852,1071,37.6
+East of England,Flu Vaccination,5572,2602,46.7
+East of England,NHS Health Check,2852,1235,43.3
+London,Bowel Screening,1179,695,58.9
+London,Breast Screening,1292,834,64.6
+London,Cardiovascular Risk Check,4693,1945,41.4
+London,Cervical Screening,3255,2244,68.9
+London,Diabetes Prevention,4693,1810,38.6
+London,Flu Vaccination,8980,4264,47.5
+London,NHS Health Check,4693,2068,44.1
+North East,Bowel Screening,441,175,39.7
+North East,Breast Screening,543,231,42.5
+North East,Cardiovascular Risk Check,1826,401,22.0
+North East,Cervical Screening,1341,661,49.3
+North East,Diabetes Prevention,1826,361,19.8
+North East,Flu Vaccination,3439,997,29.0
+North East,NHS Health Check,1826,452,24.8
+North West,Bowel Screening,692,263,38.0
+North West,Breast Screening,870,407,46.8
+North West,Cardiovascular Risk Check,2831,658,23.2
+North West,Cervical Screening,2074,1027,49.5
+North West,Diabetes Prevention,2831,564,19.9
+North West,Flu Vaccination,5363,1557,29.0
+North West,NHS Health Check,2831,730,25.8
+South East,Bowel Screening,688,419,60.9
+South East,Breast Screening,835,584,69.9
+South East,Cardiovascular Risk Check,2687,1213,45.1
+South East,Cervical Screening,1994,1463,73.4
+South East,Diabetes Prevention,2687,1102,41.0
+South East,Flu Vaccination,5362,2702,50.4
+South East,NHS Health Check,2687,1288,47.9
+South West,Bowel Screening,794,379,47.7
+South West,Breast Screening,848,481,56.7
+South West,Cardiovascular Risk Check,2879,951,33.0
+South West,Cervical Screening,1999,1151,57.6
+South West,Diabetes Prevention,2879,778,27.0
+South West,Flu Vaccination,5399,1994,36.9
+South West,NHS Health Check,2879,1020,35.4
+West Midlands,Bowel Screening,734,314,42.8
+West Midlands,Breast Screening,864,452,52.3
+West Midlands,Cardiovascular Risk Check,2850,708,24.8
+West Midlands,Cervical Screening,2106,1076,51.1
+West Midlands,Diabetes Prevention,2850,670,23.5
+West Midlands,Flu Vaccination,5378,1740,32.4
+West Midlands,NHS Health Check,2850,820,28.8
+Yorkshire,Bowel Screening,640,283,44.2
+Yorkshire,Breast Screening,822,438,53.3
+Yorkshire,Cardiovascular Risk Check,2771,775,28.0
+Yorkshire,Cervical Screening,2025,1116,55.1
+Yorkshire,Diabetes Prevention,2771,700,25.3
+Yorkshire,Flu Vaccination,5263,1782,33.9
+Yorkshire,NHS Health Check,2771,858,31.0

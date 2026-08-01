@@ -1,0 +1,16 @@
+# Virtual environment
+venv/
+
+# Raw data
+data/raw/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Mac
+.DS_Store
+
+# Environment
+.env

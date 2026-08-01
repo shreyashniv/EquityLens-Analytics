@@ -1,0 +1,7 @@
+age_band_code,age_band_label,min_age,max_age
+AB1,18-24,18,24
+AB2,25-34,25,34
+AB3,35-44,35,44
+AB4,45-54,45,54
+AB5,55-64,55,64
+AB6,65+,65,90

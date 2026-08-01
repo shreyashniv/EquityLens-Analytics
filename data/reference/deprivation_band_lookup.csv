@@ -1,0 +1,6 @@
+deprivation_quintile,deprivation_band,expected_uptake_adjustment
+1,Most Deprived,-0.18
+2,More Deprived,-0.1
+3,Average,0.0
+4,Less Deprived,0.08
+5,Least Deprived,0.15

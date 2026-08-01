@@ -1,0 +1,211 @@
+service_name,deprivation_band,ethnicity_code,total_appointments,total_dna,dna_rate,ethnicity_label
+Bowel Screening,Average,AS,103,6,5.8,Asian or Asian British
+Bowel Screening,Average,BL,22,1,4.5,Black or Black British
+Bowel Screening,Average,MI,23,1,4.3,Mixed
+Bowel Screening,Average,OT,59,9,15.3,Other
+Bowel Screening,Average,WB,429,34,7.9,White British
+Bowel Screening,Average,WO,40,3,7.5,White Other
+Bowel Screening,Least Deprived,AS,74,6,8.1,Asian or Asian British
+Bowel Screening,Least Deprived,BL,21,1,4.8,Black or Black British
+Bowel Screening,Least Deprived,MI,18,1,5.6,Mixed
+Bowel Screening,Least Deprived,OT,43,1,2.3,Other
+Bowel Screening,Least Deprived,WB,315,19,6.0,White British
+Bowel Screening,Least Deprived,WO,30,2,6.7,White Other
+Bowel Screening,Less Deprived,AS,47,3,6.4,Asian or Asian British
+Bowel Screening,Less Deprived,BL,7,1,14.3,Black or Black British
+Bowel Screening,Less Deprived,MI,8,1,12.5,Mixed
+Bowel Screening,Less Deprived,OT,45,7,15.6,Other
+Bowel Screening,Less Deprived,WB,213,18,8.5,White British
+Bowel Screening,Less Deprived,WO,20,4,20.0,White Other
+Bowel Screening,More Deprived,AS,116,16,13.8,Asian or Asian British
+Bowel Screening,More Deprived,BL,35,5,14.3,Black or Black British
+Bowel Screening,More Deprived,MI,26,2,7.7,Mixed
+Bowel Screening,More Deprived,OT,79,11,13.9,Other
+Bowel Screening,More Deprived,WB,556,75,13.5,White British
+Bowel Screening,More Deprived,WO,53,6,11.3,White Other
+Bowel Screening,Most Deprived,AS,136,22,16.2,Asian or Asian British
+Bowel Screening,Most Deprived,BL,35,7,20.0,Black or Black British
+Bowel Screening,Most Deprived,MI,22,5,22.7,Mixed
+Bowel Screening,Most Deprived,OT,97,18,18.6,Other
+Bowel Screening,Most Deprived,WB,535,98,18.3,White British
+Bowel Screening,Most Deprived,WO,57,13,22.8,White Other
+Breast Screening,Average,AS,120,5,4.2,Asian or Asian British
+Breast Screening,Average,BL,40,7,17.5,Black or Black British
+Breast Screening,Average,MI,33,6,18.2,Mixed
+Breast Screening,Average,OT,86,6,7.0,Other
+Breast Screening,Average,WB,583,57,9.8,White British
+Breast Screening,Average,WO,52,3,5.8,White Other
+Breast Screening,Least Deprived,AS,89,12,13.5,Asian or Asian British
+Breast Screening,Least Deprived,BL,21,1,4.8,Black or Black British
+Breast Screening,Least Deprived,MI,14,0,0.0,Mixed
+Breast Screening,Least Deprived,OT,73,8,11.0,Other
+Breast Screening,Least Deprived,WB,402,33,8.2,White British
+Breast Screening,Least Deprived,WO,36,1,2.8,White Other
+Breast Screening,Less Deprived,AS,58,3,5.2,Asian or Asian British
+Breast Screening,Less Deprived,BL,18,0,0.0,Black or Black British
+Breast Screening,Less Deprived,MI,9,0,0.0,Mixed
+Breast Screening,Less Deprived,OT,53,3,5.7,Other
+Breast Screening,Less Deprived,WB,235,14,6.0,White British
+Breast Screening,Less Deprived,WO,16,0,0.0,White Other
+Breast Screening,More Deprived,AS,204,38,18.6,Asian or Asian British
+Breast Screening,More Deprived,BL,50,5,10.0,Black or Black British
+Breast Screening,More Deprived,MI,43,9,20.9,Mixed
+Breast Screening,More Deprived,OT,142,21,14.8,Other
+Breast Screening,More Deprived,WB,794,117,14.7,White British
+Breast Screening,More Deprived,WO,86,10,11.6,White Other
+Breast Screening,Most Deprived,AS,181,42,23.2,Asian or Asian British
+Breast Screening,Most Deprived,BL,57,18,31.6,Black or Black British
+Breast Screening,Most Deprived,MI,44,10,22.7,Mixed
+Breast Screening,Most Deprived,OT,136,27,19.9,Other
+Breast Screening,Most Deprived,WB,748,136,18.2,White British
+Breast Screening,Most Deprived,WO,82,17,20.7,White Other
+Cardiovascular Risk Check,Average,AS,252,21,8.3,Asian or Asian British
+Cardiovascular Risk Check,Average,BL,67,9,13.4,Black or Black British
+Cardiovascular Risk Check,Average,MI,60,4,6.7,Mixed
+Cardiovascular Risk Check,Average,OT,193,9,4.7,Other
+Cardiovascular Risk Check,Average,WB,1198,103,8.6,White British
+Cardiovascular Risk Check,Average,WO,127,11,8.7,White Other
+Cardiovascular Risk Check,Least Deprived,AS,224,23,10.3,Asian or Asian British
+Cardiovascular Risk Check,Least Deprived,BL,53,4,7.5,Black or Black British
+Cardiovascular Risk Check,Least Deprived,MI,43,2,4.7,Mixed
+Cardiovascular Risk Check,Least Deprived,OT,145,16,11.0,Other
+Cardiovascular Risk Check,Least Deprived,WB,965,80,8.3,White British
+Cardiovascular Risk Check,Least Deprived,WO,103,12,11.7,White Other
+Cardiovascular Risk Check,Less Deprived,AS,131,13,9.9,Asian or Asian British
+Cardiovascular Risk Check,Less Deprived,BL,37,2,5.4,Black or Black British
+Cardiovascular Risk Check,Less Deprived,MI,33,2,6.1,Mixed
+Cardiovascular Risk Check,Less Deprived,OT,106,9,8.5,Other
+Cardiovascular Risk Check,Less Deprived,WB,575,48,8.3,White British
+Cardiovascular Risk Check,Less Deprived,WO,66,2,3.0,White Other
+Cardiovascular Risk Check,More Deprived,AS,280,38,13.6,Asian or Asian British
+Cardiovascular Risk Check,More Deprived,BL,66,10,15.2,Black or Black British
+Cardiovascular Risk Check,More Deprived,MI,74,5,6.8,Mixed
+Cardiovascular Risk Check,More Deprived,OT,205,44,21.5,Other
+Cardiovascular Risk Check,More Deprived,WB,1489,220,14.8,White British
+Cardiovascular Risk Check,More Deprived,WO,146,20,13.7,White Other
+Cardiovascular Risk Check,Most Deprived,AS,249,54,21.7,Asian or Asian British
+Cardiovascular Risk Check,Most Deprived,BL,67,12,17.9,Black or Black British
+Cardiovascular Risk Check,Most Deprived,MI,54,10,18.5,Mixed
+Cardiovascular Risk Check,Most Deprived,OT,188,34,18.1,Other
+Cardiovascular Risk Check,Most Deprived,WB,1368,235,17.2,White British
+Cardiovascular Risk Check,Most Deprived,WO,159,28,17.6,White Other
+Cervical Screening,Average,AS,349,35,10.0,Asian or Asian British
+Cervical Screening,Average,BL,83,6,7.2,Black or Black British
+Cervical Screening,Average,MI,69,9,13.0,Mixed
+Cervical Screening,Average,OT,221,27,12.2,Other
+Cervical Screening,Average,WB,1453,155,10.7,White British
+Cervical Screening,Average,WO,151,15,9.9,White Other
+Cervical Screening,Least Deprived,AS,237,24,10.1,Asian or Asian British
+Cervical Screening,Least Deprived,BL,59,12,20.3,Black or Black British
+Cervical Screening,Least Deprived,MI,33,5,15.2,Mixed
+Cervical Screening,Least Deprived,OT,196,21,10.7,Other
+Cervical Screening,Least Deprived,WB,1021,115,11.3,White British
+Cervical Screening,Least Deprived,WO,98,9,9.2,White Other
+Cervical Screening,Less Deprived,AS,151,16,10.6,Asian or Asian British
+Cervical Screening,Less Deprived,BL,41,9,22.0,Black or Black British
+Cervical Screening,Less Deprived,MI,42,4,9.5,Mixed
+Cervical Screening,Less Deprived,OT,114,11,9.6,Other
+Cervical Screening,Less Deprived,WB,587,65,11.1,White British
+Cervical Screening,Less Deprived,WO,55,3,5.5,White Other
+Cervical Screening,More Deprived,AS,434,64,14.7,Asian or Asian British
+Cervical Screening,More Deprived,BL,102,17,16.7,Black or Black British
+Cervical Screening,More Deprived,MI,98,14,14.3,Mixed
+Cervical Screening,More Deprived,OT,314,46,14.6,Other
+Cervical Screening,More Deprived,WB,1950,319,16.4,White British
+Cervical Screening,More Deprived,WO,206,35,17.0,White Other
+Cervical Screening,Most Deprived,AS,470,90,19.1,Asian or Asian British
+Cervical Screening,Most Deprived,BL,119,27,22.7,Black or Black British
+Cervical Screening,Most Deprived,MI,104,22,21.2,Mixed
+Cervical Screening,Most Deprived,OT,336,69,20.5,Other
+Cervical Screening,Most Deprived,WB,2087,435,20.8,White British
+Cervical Screening,Most Deprived,WO,217,46,21.2,White Other
+Diabetes Prevention,Average,AS,238,22,9.2,Asian or Asian British
+Diabetes Prevention,Average,BL,58,8,13.8,Black or Black British
+Diabetes Prevention,Average,MI,57,3,5.3,Mixed
+Diabetes Prevention,Average,OT,174,16,9.2,Other
+Diabetes Prevention,Average,WB,1066,105,9.8,White British
+Diabetes Prevention,Average,WO,112,9,8.0,White Other
+Diabetes Prevention,Least Deprived,AS,189,12,6.3,Asian or Asian British
+Diabetes Prevention,Least Deprived,BL,66,6,9.1,Black or Black British
+Diabetes Prevention,Least Deprived,MI,43,6,14.0,Mixed
+Diabetes Prevention,Least Deprived,OT,141,15,10.6,Other
+Diabetes Prevention,Least Deprived,WB,933,89,9.5,White British
+Diabetes Prevention,Least Deprived,WO,96,11,11.5,White Other
+Diabetes Prevention,Less Deprived,AS,107,12,11.2,Asian or Asian British
+Diabetes Prevention,Less Deprived,BL,29,4,13.8,Black or Black British
+Diabetes Prevention,Less Deprived,MI,31,3,9.7,Mixed
+Diabetes Prevention,Less Deprived,OT,99,12,12.1,Other
+Diabetes Prevention,Less Deprived,WB,533,43,8.1,White British
+Diabetes Prevention,Less Deprived,WO,60,6,10.0,White Other
+Diabetes Prevention,More Deprived,AS,249,41,16.5,Asian or Asian British
+Diabetes Prevention,More Deprived,BL,74,15,20.3,Black or Black British
+Diabetes Prevention,More Deprived,MI,56,17,30.4,Mixed
+Diabetes Prevention,More Deprived,OT,182,24,13.2,Other
+Diabetes Prevention,More Deprived,WB,1347,199,14.8,White British
+Diabetes Prevention,More Deprived,WO,127,25,19.7,White Other
+Diabetes Prevention,Most Deprived,AS,228,51,22.4,Asian or Asian British
+Diabetes Prevention,Most Deprived,BL,47,6,12.8,Black or Black British
+Diabetes Prevention,Most Deprived,MI,57,14,24.6,Mixed
+Diabetes Prevention,Most Deprived,OT,161,29,18.0,Other
+Diabetes Prevention,Most Deprived,WB,1245,229,18.4,White British
+Diabetes Prevention,Most Deprived,WO,136,24,17.6,White Other
+Flu Vaccination,Average,AS,592,63,10.6,Asian or Asian British
+Flu Vaccination,Average,BL,141,17,12.1,Black or Black British
+Flu Vaccination,Average,MI,135,16,11.9,Mixed
+Flu Vaccination,Average,OT,436,48,11.0,Other
+Flu Vaccination,Average,WB,2579,258,10.0,White British
+Flu Vaccination,Average,WO,291,38,13.1,White Other
+Flu Vaccination,Least Deprived,AS,476,58,12.2,Asian or Asian British
+Flu Vaccination,Least Deprived,BL,130,19,14.6,Black or Black British
+Flu Vaccination,Least Deprived,MI,89,10,11.2,Mixed
+Flu Vaccination,Least Deprived,OT,356,47,13.2,Other
+Flu Vaccination,Least Deprived,WB,2069,194,9.4,White British
+Flu Vaccination,Least Deprived,WO,217,24,11.1,White Other
+Flu Vaccination,Less Deprived,AS,307,35,11.4,Asian or Asian British
+Flu Vaccination,Less Deprived,BL,71,7,9.9,Black or Black British
+Flu Vaccination,Less Deprived,MI,58,5,8.6,Mixed
+Flu Vaccination,Less Deprived,OT,206,18,8.7,Other
+Flu Vaccination,Less Deprived,WB,1232,147,11.9,White British
+Flu Vaccination,Less Deprived,WO,131,10,7.6,White Other
+Flu Vaccination,More Deprived,AS,681,114,16.7,Asian or Asian British
+Flu Vaccination,More Deprived,BL,176,22,12.5,Black or Black British
+Flu Vaccination,More Deprived,MI,165,31,18.8,Mixed
+Flu Vaccination,More Deprived,OT,515,95,18.4,Other
+Flu Vaccination,More Deprived,WB,3260,498,15.3,White British
+Flu Vaccination,More Deprived,WO,326,47,14.4,White Other
+Flu Vaccination,Most Deprived,AS,654,143,21.9,Asian or Asian British
+Flu Vaccination,Most Deprived,BL,166,22,13.3,Black or Black British
+Flu Vaccination,Most Deprived,MI,161,30,18.6,Mixed
+Flu Vaccination,Most Deprived,OT,470,92,19.6,Other
+Flu Vaccination,Most Deprived,WB,3308,665,20.1,White British
+Flu Vaccination,Most Deprived,WO,325,68,20.9,White Other
+NHS Health Check,Average,AS,270,24,8.9,Asian or Asian British
+NHS Health Check,Average,BL,63,4,6.3,Black or Black British
+NHS Health Check,Average,MI,69,6,8.7,Mixed
+NHS Health Check,Average,OT,202,19,9.4,Other
+NHS Health Check,Average,WB,1256,93,7.4,White British
+NHS Health Check,Average,WO,123,9,7.3,White Other
+NHS Health Check,Least Deprived,AS,201,28,13.9,Asian or Asian British
+NHS Health Check,Least Deprived,BL,65,5,7.7,Black or Black British
+NHS Health Check,Least Deprived,MI,51,8,15.7,Mixed
+NHS Health Check,Least Deprived,OT,169,17,10.1,Other
+NHS Health Check,Least Deprived,WB,1031,84,8.1,White British
+NHS Health Check,Least Deprived,WO,112,9,8.0,White Other
+NHS Health Check,Less Deprived,AS,145,13,9.0,Asian or Asian British
+NHS Health Check,Less Deprived,BL,28,2,7.1,Black or Black British
+NHS Health Check,Less Deprived,MI,32,4,12.5,Mixed
+NHS Health Check,Less Deprived,OT,102,15,14.7,Other
+NHS Health Check,Less Deprived,WB,629,45,7.2,White British
+NHS Health Check,Less Deprived,WO,58,10,17.2,White Other
+NHS Health Check,More Deprived,AS,313,62,19.8,Asian or Asian British
+NHS Health Check,More Deprived,BL,92,11,12.0,Black or Black British
+NHS Health Check,More Deprived,MI,71,4,5.6,Mixed
+NHS Health Check,More Deprived,OT,228,32,14.0,Other
+NHS Health Check,More Deprived,WB,1611,222,13.8,White British
+NHS Health Check,More Deprived,WO,149,19,12.8,White Other
+NHS Health Check,Most Deprived,AS,304,58,19.1,Asian or Asian British
+NHS Health Check,Most Deprived,BL,78,17,21.8,Black or Black British
+NHS Health Check,Most Deprived,MI,67,11,16.4,Mixed
+NHS Health Check,Most Deprived,OT,196,38,19.4,Other
+NHS Health Check,Most Deprived,WB,1553,297,19.1,White British
+NHS Health Check,Most Deprived,WO,175,29,16.6,White Other

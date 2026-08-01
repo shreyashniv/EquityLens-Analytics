@@ -1,0 +1,36 @@
+service_name,deprivation_band,deprivation_quintile,total_invited,total_took_up,uptake_rate
+Bowel Screening,Average,3,1173,676,57.6
+Bowel Screening,Least Deprived,5,719,501,69.7
+Bowel Screening,Less Deprived,4,503,340,67.6
+Bowel Screening,More Deprived,2,1921,865,45.0
+Bowel Screening,Most Deprived,1,2261,882,39.0
+Breast Screening,Average,3,1381,914,66.2
+Breast Screening,Least Deprived,5,818,635,77.6
+Breast Screening,Less Deprived,4,559,389,69.6
+Breast Screening,More Deprived,2,2321,1319,56.8
+Breast Screening,Most Deprived,1,2723,1248,45.8
+Cardiovascular Risk Check,Average,3,4522,1897,42.0
+Cardiovascular Risk Check,Least Deprived,5,2778,1533,55.2
+Cardiovascular Risk Check,Less Deprived,4,1831,948,51.8
+Cardiovascular Risk Check,More Deprived,2,7530,2260,30.0
+Cardiovascular Risk Check,Most Deprived,1,9392,2085,22.2
+Cervical Screening,Average,3,3357,2326,69.3
+Cervical Screening,Least Deprived,5,2009,1644,81.8
+Cervical Screening,Less Deprived,4,1295,990,76.4
+Cervical Screening,More Deprived,2,5511,3104,56.3
+Cervical Screening,Most Deprived,1,6780,3333,49.2
+Diabetes Prevention,Average,3,4522,1705,37.7
+Diabetes Prevention,Least Deprived,5,2778,1468,52.8
+Diabetes Prevention,Less Deprived,4,1831,859,46.9
+Diabetes Prevention,More Deprived,2,7530,2035,27.0
+Diabetes Prevention,Most Deprived,1,9392,1874,20.0
+Flu Vaccination,Average,3,9016,4174,46.3
+Flu Vaccination,Least Deprived,5,5496,3337,60.7
+Flu Vaccination,Less Deprived,4,3517,2005,57.0
+Flu Vaccination,More Deprived,2,14343,5123,35.7
+Flu Vaccination,Most Deprived,1,17628,5084,28.8
+NHS Health Check,Average,3,4522,1983,43.9
+NHS Health Check,Least Deprived,5,2778,1629,58.6
+NHS Health Check,Less Deprived,4,1831,994,54.3
+NHS Health Check,More Deprived,2,7530,2464,32.7
+NHS Health Check,Most Deprived,1,9392,2373,25.3
